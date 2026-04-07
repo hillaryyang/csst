@@ -1,0 +1,28 @@
+.my-alert.dialog-pane {
+    -fx-background-color: lightgreen;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -text-align: center;
+}
+
+.my-alert.dialog-pane:header .header-panel .label {
+    -fx-font-size: 20px;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -text-align: center;
+}
+
+.my-alert.dialog-pane .content.label {
+    -fx-font-size: 20px;
+    -fx-text-fill: black;
+    -text-align: center;
+}
+
+.my-alert.dialog-pane .button {
+    -fx-background-color: #3c3f41;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -text-align: center;
+}
+
+

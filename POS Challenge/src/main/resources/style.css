@@ -1,0 +1,45 @@
+/*light theme*/
+*.root {
+    -fx-font-family: Arial, sans-serif;
+    -fx-text-base-color: black;
+}
+
+.label {
+    -fx-font-family: "Verdana";
+}
+
+*.light {
+    -fx-background: mintcream;
+}
+
+.button-light {
+    -fx-background-color: green;
+    -fx-text-fill: black;
+}
+
+.list-view-light {
+    -fx-control-inner-background: lightgreen;
+}
+
+.list-view-light .list-cell {
+    -fx-text-fill: black;
+}
+
+.menu-bar {
+    -fx-background-color: lightgreen;
+    -fx-border-color: darkgreen;
+    -fx-border-width: 2px;
+    -fx-border-style: solid;
+
+}
+
+.menu-bar .label {
+    -fx-text-fill: black;
+}
+
+.button {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 10pt;
+    -fx-text-fill: white;
+}
+

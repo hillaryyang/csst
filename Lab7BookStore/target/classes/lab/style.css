@@ -1,0 +1,35 @@
+/*light theme*/
+*.light {
+    -fx-background: mintcream;
+}
+
+.button-light {
+    -fx-background-color: paleturquoise;
+    -fx-text-fill: black;
+}
+
+.list-view-light {
+    -fx-control-inner-background: white;
+}
+
+.list-view-light .list-cell {
+    -fx-text-fill: black;
+}
+
+/* dark */
+*.dark {
+    -fx-background: dimgray;
+}
+
+.button-dark {
+    -fx-background-color: purple;
+    -fx-text-fill: white;
+}
+
+.list-view-dark {
+    -fx-control-inner-background: slategrey;
+}
+
+.list-view-dark .list-cell {
+    -fx-text-fill: white;
+}

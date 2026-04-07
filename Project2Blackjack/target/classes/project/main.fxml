@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="587.0" prefWidth="654.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.Controller">
+   <children>
+      <ImageView fx:id="logo" fitHeight="72.0" fitWidth="140.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@bj_logo.png" />
+         </image>
+      </ImageView>
+      <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="38.0" prefWidth="620.0">
+         <children>
+            <Label prefHeight="7.0" prefWidth="104.0" text="Dealer Hand">
+               <font>
+                  <Font name="Arial" size="1.0" />
+               </font>
+               <HBox.margin>
+                  <Insets bottom="10.0" left="10.0" right="30.0" top="10.0" />
+               </HBox.margin>
+            </Label>
+            <Label fx:id="dealerValue" text="Value: " />
+         </children>
+      </HBox>
+      <HBox fx:id="dealerHand" alignment="CENTER" prefHeight="152.0" prefWidth="628.0" styleClass="white-border" stylesheets="@style.css">
+         <padding>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </padding>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="34.0" prefWidth="615.0">
+         <children>
+            <Label text="Player Hand">
+               <HBox.margin>
+                  <Insets bottom="10.0" left="10.0" right="30.0" top="10.0" />
+               </HBox.margin>
+            </Label>
+            <Label fx:id="playerValue" text="Value: " />
+         </children>
+      </HBox>
+      <HBox fx:id="playerHand" alignment="CENTER" prefHeight="171.0" prefWidth="614.0" styleClass="white-border">
+         <VBox.margin>
+            <Insets bottom="7.0" left="7.0" right="7.0" top="7.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="62.0" prefWidth="600.0">
+         <children>
+            <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="67.0" prefWidth="150.0">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <children>
+                  <Label fx:id="playerScore" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="23.0" prefWidth="189.0" text="Player Score:" />
+                  <Label fx:id="dealerScore" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="23.0" prefWidth="190.0" text="Dealer Score: " />
+               </children></VBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="playButton" mnemonicParsing="false" onAction="#startGame" text="Play" />
+                  <Button fx:id="hitButton" mnemonicParsing="false" onAction="#hit" text="Hit">
+                     <HBox.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="standButton" mnemonicParsing="false" onAction="#stand" text="Stand" />
+               </children>
+            </HBox>
+            <VBox alignment="CENTER" prefHeight="67.0" prefWidth="152.0">
+               <HBox.margin>
+                  <Insets left="30.0" />
+               </HBox.margin>
+               <children>
+                  <Label fx:id="outcome" alignment="CENTER" prefHeight="23.0" prefWidth="181.0" text="Match Outcome" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</VBox>
