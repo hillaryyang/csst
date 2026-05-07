@@ -21,7 +21,7 @@
           </Menu>
         </menus>
       </MenuBar>
-      <VBox alignment="CENTER" layoutY="30.0" prefHeight="373.0" prefWidth="597.0">
+      <VBox fx:id="startScreen" alignment="CENTER" layoutY="30.0" prefHeight="373.0" prefWidth="597.0">
          <children>
             <Label fx:id="catcher" text="Circle Catcher">
                <font>
@@ -31,7 +31,7 @@
                   <Insets bottom="5.0" />
                </VBox.margin>
             </Label>
-            <Button fx:id="playButton" mnemonicParsing="false" text="Play">
+            <Button fx:id="playButton" mnemonicParsing="false" onAction="#startGame" text="Play">
                <font>
                   <Font size="29.0" />
                </font>

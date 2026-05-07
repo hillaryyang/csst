@@ -18,7 +18,6 @@ public class App extends Application {
        scene = new Scene(p);
        stage.setScene(scene);
        stage.show();
-       Controller controller = (Controller) fxmlLoader.getController();
 
        //Add key press event handler to the scene here
 
